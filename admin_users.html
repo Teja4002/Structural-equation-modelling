@@ -1,0 +1,79 @@
+{% extends "base.html" %}
+{% block title %}User Management{% endblock %}
+{% block page_title %}User Management{% endblock %}
+{% block breadcrumb %}Admin / Users{% endblock %}
+{% block content %}
+{% if msg %}
+<div class="alert alert-{{ 'success' if msg[0]=='success' else 'error' }}">
+  <i class="fas fa-{{ 'circle-check' if msg[0]=='success' else 'circle-exclamation' }}"></i> {{ msg[1] }}
+</div>
+{% endif %}
+
+<div style="display:grid;grid-template-columns:1fr 340px;gap:24px;align-items:start;">
+  <!-- User list -->
+  <div class="card">
+    <div class="card-title"><i class="fas fa-users" style="color:var(--sun);margin-right:8px;"></i>All Users</div>
+    <div class="table-wrap">
+      <table class="user-table">
+        <thead>
+          <tr><th>Username</th><th>Role</th><th>Action</th></tr>
+        </thead>
+        <tbody>
+          {% for uname, info in users.items() %}
+          <tr>
+            <td>
+              <div style="display:flex;align-items:center;gap:10px;">
+                <div style="width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,var(--sun),var(--gold));display:flex;align-items:center;justify-content:center;font-size:0.8rem;color:#fff;font-weight:700;">
+                  {{ uname[0]|upper }}
+                </div>
+                {{ uname }}
+              </div>
+            </td>
+            <td><span class="role-pill role-{{ info.role }}">{{ info.role }}</span></td>
+            <td>
+              {% if uname != 'admin' %}
+              <form method="POST" style="display:inline;" onsubmit="return confirm('Delete {{ uname }}?')">
+                <input type="hidden" name="action" value="delete"/>
+                <input type="hidden" name="username" value="{{ uname }}"/>
+                <button type="submit" class="btn btn-danger" style="padding:5px 14px;font-size:0.78rem;">
+                  <i class="fas fa-trash-can"></i> Delete
+                </button>
+              </form>
+              {% else %}
+              <span style="font-size:0.75rem;color:rgba(92,48,0,0.45);">Protected</span>
+              {% endif %}
+            </td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- Add user -->
+  <div class="card">
+    <div class="card-title"><i class="fas fa-user-plus" style="color:var(--sun);margin-right:8px;"></i>Add New User</div>
+    <form method="POST">
+      <input type="hidden" name="action" value="add"/>
+      <div class="form-group">
+        <label class="form-label">Username</label>
+        <input type="text" name="username" class="form-control" placeholder="e.g. analyst01" required/>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Password</label>
+        <input type="password" name="password" class="form-control" placeholder="Set a password" required/>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Role</label>
+        <select name="role" class="form-control">
+          <option value="user">User</option>
+          <option value="admin">Admin</option>
+        </select>
+      </div>
+      <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">
+        <i class="fas fa-plus"></i> Create User
+      </button>
+    </form>
+  </div>
+</div>
+{% endblock %}

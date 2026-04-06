@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+{% block title %}User Dashboard{% endblock %}
+{% block page_title %}My Dashboard{% endblock %}
+{% block breadcrumb %}User / Overview{% endblock %}
+{% block content %}
+<div class="stat-grid">
+  <div class="stat-card">
+    <div class="stat-icon"><i class="fas fa-chart-bar"></i></div>
+    <div class="stat-val">2</div>
+    <div class="stat-lbl">Models Available</div>
+  </div>
+  <div class="stat-card alt">
+    <div class="stat-icon"><i class="fas fa-diagram-project"></i></div>
+    <div class="stat-val">6</div>
+    <div class="stat-lbl">SEM Chart Types</div>
+  </div>
+</div>
+
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;">
+  <div class="card" style="border-left:4px solid var(--sun);">
+    <div class="card-title"><i class="fas fa-chart-bar" style="color:var(--sun);margin-right:8px;"></i>Breach Predictions</div>
+    <p style="font-size:0.85rem;color:var(--soft);line-height:1.7;">
+      Upload a test CSV (without a target column) and get breach type predictions from LightGBM or Stacking Classifier. Results include a distribution chart and a downloadable table.
+    </p>
+    <a href="{{ url_for('user_predict') }}" class="btn btn-primary" style="margin-top:16px;">
+      <i class="fas fa-play"></i> Start Predicting
+    </a>
+  </div>
+  <div class="card" style="border-left:4px solid var(--gold);">
+    <div class="card-title"><i class="fas fa-diagram-project" style="color:var(--gold);margin-right:8px;"></i>SEM Visualization</div>
+    <p style="font-size:0.85rem;color:var(--soft);line-height:1.7;">
+      Upload any breach dataset and explore Structural Equation Modeling charts — breach distributions, time trends, state breakdowns, correlation heatmaps, and path diagrams.
+    </p>
+    <a href="{{ url_for('user_sem') }}" class="btn btn-primary" style="margin-top:16px;">
+      <i class="fas fa-chart-line"></i> Open SEM
+    </a>
+  </div>
+</div>
+
+<div class="card" style="margin-top:22px;">
+  <div class="card-title"><i class="fas fa-lightbulb" style="color:var(--sun);margin-right:8px;"></i>Quick Tips</div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px;margin-top:8px;">
+    <div style="padding:14px;background:rgba(255,165,0,0.07);border-radius:10px;">
+      <strong style="font-size:0.82rem;color:var(--mid);">For Predictions</strong>
+      <p style="font-size:0.8rem;color:var(--soft);margin-top:6px;line-height:1.5;">CSV must have at least: State, Name_of_Covered_Entity, Location_of_Breached_Information, Individuals_Affected, year</p>
+    </div>
+    <div style="padding:14px;background:rgba(255,165,0,0.07);border-radius:10px;">
+      <strong style="font-size:0.82rem;color:var(--mid);">Model Choice</strong>
+      <p style="font-size:0.8rem;color:var(--soft);margin-top:6px;line-height:1.5;">LightGBM is faster. Stacking Classifier is generally more accurate but slower to return results.</p>
+    </div>
+    <div style="padding:14px;background:rgba(255,165,0,0.07);border-radius:10px;">
+      <strong style="font-size:0.82rem;color:var(--mid);">SEM Analysis</strong>
+      <p style="font-size:0.8rem;color:var(--soft);margin-top:6px;line-height:1.5;">Works on raw breach CSVs including the training format. Results show 6 different analytical views.</p>
+    </div>
+  </div>
+</div>
+{% endblock %}

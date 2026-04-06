@@ -1,0 +1,78 @@
+{% extends "base.html" %}
+{% block title %}Predictions{% endblock %}
+{% block page_title %}Breach Type Prediction{% endblock %}
+{% block breadcrumb %}User / Predictions{% endblock %}
+{% block content %}
+<div class="card" style="margin-bottom:24px;">
+  <div class="card-title"><i class="fas fa-upload" style="color:var(--sun);margin-right:8px;"></i>Upload Test Data</div>
+  {% if error %}
+  <div class="alert alert-error"><i class="fas fa-circle-exclamation"></i> {{ error }}</div>
+  {% endif %}
+  <form method="POST" enctype="multipart/form-data">
+    <div style="display:grid;grid-template-columns:1fr 220px auto;gap:16px;align-items:end;">
+      <div class="form-group" style="margin-bottom:0;">
+        <label class="form-label">Test CSV (no target column)</label>
+        <div class="upload-area" onclick="document.getElementById('testFile').click()" style="padding:20px;">
+          <input type="file" name="dataset" id="testFile" accept=".csv" onchange="showName(this)"/>
+          <i class="fas fa-file-csv" style="font-size:1.5rem;color:var(--amber);display:block;margin-bottom:6px;" id="fileIcon"></i>
+          <p id="fileName" style="font-size:0.82rem;">Click to upload CSV</p>
+        </div>
+      </div>
+      <div class="form-group" style="margin-bottom:0;">
+        <label class="form-label">Select Model</label>
+        <select name="model" class="form-control">
+          <option value="lgb">⚡ LightGBM</option>
+          <option value="stack">🧱 Stacking Classifier</option>
+        </select>
+      </div>
+      <button type="submit" class="btn btn-primary" style="height:48px;">
+        <i class="fas fa-wand-magic-sparkles"></i> Predict
+      </button>
+    </div>
+  </form>
+</div>
+
+{% if results %}
+<div class="card" style="margin-bottom:24px;">
+  <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:16px;">
+    <div class="card-title" style="margin-bottom:0;">
+      <i class="fas fa-circle-check" style="color:#27ae60;margin-right:8px;"></i>Prediction Results
+    </div>
+    <div style="display:flex;gap:10px;align-items:center;">
+      <span style="padding:4px 12px;background:rgba(255,107,0,0.1);border-radius:20px;font-size:0.75rem;color:var(--soft);">
+        Model: {{ results.model }}
+      </span>
+      <span style="padding:4px 12px;background:rgba(39,174,96,0.1);border-radius:20px;font-size:0.75rem;color:#27ae60;">
+        {{ results.total }} rows processed
+      </span>
+    </div>
+  </div>
+
+  <img src="data:image/png;base64,{{ results.chart }}" style="width:100%;border-radius:10px;border:1px solid rgba(255,165,0,0.15);margin-bottom:20px;" alt="Prediction Distribution"/>
+
+  <div class="divider"></div>
+  <div style="margin-bottom:10px;display:flex;align-items:center;justify-content:space-between;">
+    <span style="font-size:0.85rem;font-weight:600;color:var(--mid);">Sample Predictions (top 50 rows)</span>
+  </div>
+  <div class="table-wrap">
+    {{ results.table|safe }}
+  </div>
+</div>
+{% else %}
+<div style="text-align:center;padding:60px 20px;color:rgba(92,48,0,0.4);">
+  <i class="fas fa-wand-magic-sparkles" style="font-size:3rem;margin-bottom:16px;display:block;"></i>
+  <p style="font-size:0.95rem;">Upload a test CSV to generate breach type predictions</p>
+  <p style="font-size:0.8rem;margin-top:8px;">The model was trained by your admin — no target column required</p>
+</div>
+{% endif %}
+
+<script>
+function showName(input){
+  if(input.files[0]){
+    document.getElementById('fileName').textContent='Selected: '+input.files[0].name;
+    document.getElementById('fileIcon').className='fas fa-check-circle';
+    document.getElementById('fileIcon').style.color='#27ae60';
+  }
+}
+</script>
+{% endblock %}

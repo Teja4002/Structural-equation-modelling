@@ -1,0 +1,111 @@
+Unnamed: 0,Number,Name_of_Covered_Entity,State,Business_Associate_Involved,Individuals_Affected,Date_of_Breach,Location_of_Breached_Information,Date_Posted_or_Updated,Summary,breach_start,breach_end,year,State_enc,Entity_enc,Location_enc,Business_enc
+261,260,County of Los Angeles,CA,No,667,2011-02-23,Laptop,2014-01-23,Unknown,2011-02-23,Not Closed,2011,4,202,16,143
+833,832,Schuylkill Health System,PA,No,2810,2013-08-07,Laptop,2014-01-23,Unknown,2013-08-07,Not Closed,2013,38,704,16,143
+847,846,Mount Sinai Medical Center,NY,No,610,2013-08-01,Other Portable Electronic Device,2014-02-12,Unknown,2013-08-01,Not Closed,2013,34,544,35,143
+1007,1006,Greenwood Leflore Hospital,MS,No,3750,2014-02-23,Other,2014-05-09,Unknown,2014-02-23,Not Closed,2014,25,301,34,143
+89,88,VA North Texas Health Care System,TX,No,4083,2010-05-04,Paper,2014-01-23,Unknown,2010-05-04,Not Closed,2010,44,915,40,143
+458,457,Applegate Valley Family Medicine,OR,Dr. Trandinh,2300,,Laptop,2014-01-23,Unknown,2011-12-01,2011-12-17,2011,37,49,16,75
+185,184,University of Arkansas for Medical Sciences,AR,No,1000,2010-10-12,"Other Portable Electronic Device, Other",2014-01-23,Unknown,2010-10-12,Not Closed,2010,2,877,36,143
+988,987,Palomar Health,CA,No,5499,2014-02-21,Other Portable Electronic Device,2014-04-21,Unknown,2014-02-21,Not Closed,2014,4,612,35,143
+368,367,"Bonney Lake Medical Center and Mythili R. Ramachandran, MD",WA,No,2367,2011-08-12,"Laptop, Desktop Computer",2014-02-14,Unknown,2011-08-12,Not Closed,2011,48,97,17,143
+559,558,VNA HealthCare,CT,EMC,7461,2012-06-25,Laptop,2014-02-19,Unknown,2012-06-25,Not Closed,2012,6,918,16,77
+97,96,"University of Louisville Research Foundation, Inc., DBA The Kidney Disease Program",KY,No,708,2008-10-01,Network Server,2014-01-23,Unknown,2008-10-01,Not Closed,2008,17,887,30,143
+32,31,Carle Clinic Association,IL,No,1300,2010-01-13,"Other, Paper",2014-01-23,Unknown,2010-01-13,Not Closed,2010,14,133,39,143
+87,86,Omaha Construction Industry Health and Welfare Plan,NE,DeBoer & Associates,800,2009-01-11,Laptop,2014-01-23,Unknown,2009-01-11,Not Closed,2009,29,595,16,66
+320,319,Department of Health Care Policy and Financing,CO,Department of Personnel and Administration,3589,2011-05-06,Other,2014-02-14,Unknown,2011-05-06,Not Closed,2011,5,226,34,72
+530,529,Titus Regional Medical Center,TX,No,500,2012-03-29,Other,2014-01-23,Unknown,2012-03-29,Not Closed,2012,44,837,34,143
+214,213,Osceola Medical Center,WI,Hils Transcription,585,2010-11-25,Other,2014-01-23,Unknown,2010-11-25,Not Closed,2010,49,606,34,105
+429,428,"Soundpath Health, Inc",WA,No,7581,2011-11-22,Laptop,2014-02-14,Unknown,2011-11-22,Not Closed,2011,48,729,16,143
+529,528,Titus Regional Medical Center,TX,No,5700,2012-03-27,Laptop,2014-01-23,Unknown,2012-03-27,Not Closed,2012,44,837,16,143
+257,256,Texas Health Arlington Memorial Hospital,TX,No,654,2010-12-23,Electronic Medical Record,2014-01-23,"The IT department turned on the switch to a BA HIE without notifying patients of the exchange or obtaining authorization.  The interface transmitted the PHI of 654 individuals. The PHI disclosed included patient names, addresses, dates of birth, social security numbers, other identifiers, diagnosis/conditions, medications, lab results, other treatment information and financial information. Following the breach, the CE revised the IT process, created a checklist that included notifying the affected departments and provided  additional training to IT and registration employees.  
+
+",2010-12-23,Not Closed,2010,44,803,14,143
+356,355,"HEALTH RESEARCH INSTITUTE, INC., PFEIFFER TREATMENT CENTER",IL,No,2000,2011-07-01,"Desktop Computer, Network Server",2014-01-23,Unknown,2011-07-01,Not Closed,2011,14,311,3,143
+232,231,"Benefit Resources, Inc.",SC,Travis Software Corp.,16200,2010-10-13,"Other Portable Electronic Device, Other",2014-01-23,Unknown,2010-10-13,Not Closed,2010,41,82,36,212
+895,894,L.A. Gay & Lesbian Center,CA,No,59000,,Network Server,2014-01-23,Unknown,2013-09-17,2013-11-08,2013,4,433,30,143
+723,722,Oregon Health & Science University,OR,No,1076,2013-02-22,Laptop,2014-01-23,Unknown,2013-02-22,Not Closed,2013,37,599,16,143
+441,440,Department of Medical Assistance Services,VA,"ACS, Affiliated Computer Services, Inc., A Xerox Company",1444,,Paper,2014-01-23,Unknown,2011-11-02,2011-11-16,2011,46,227,40,1
+297,296,Medicare Fee-for-Service Program,MD,"Cahaba Government Benefit Administrators, LLC",13412,2011-04-11,Paper,2014-01-23,Unknown,2011-04-11,Not Closed,2011,20,502,40,45
+617,616,Northern Trust,IL,Blue Cross Blue Shield,500,2012-09-13,Network Server,2014-03-24,Unknown,2012-09-13,Not Closed,2012,14,578,30,38
+159,158,LabCorp Patient Service Center,NV,No,507,2010-08-02,Paper,2014-01-23,Unknown,2010-08-02,Not Closed,2010,33,436,40,143
+891,890,Methodist Dallas Medical Center,TX,No,44000,,Other,2014-01-23,Unknown,2005-09-01,2013-08-01,2005,44,513,34,143
+931,930,Easter Seal Society of Superior California,CA,No,3026,2013-12-10,Laptop,2014-02-21,Unknown,2013-12-10,Not Closed,2013,4,244,16,143
+654,653,"Child & Family Psychological Services, Inc.",MA,"Clearpoint Design, Inc.",7250,,Network Server,2014-01-23,Unknown,2012-10-18,2012-10-29,2012,19,157,30,52
+695,694,"State of California, Dept. of Developmental Services",CA,North Los Angeles County Regional Center ,18162,2012-11-10,Laptop,2014-01-23,Unknown,2012-11-10,Not Closed,2012,4,773,16,145
+571,570,Central States Southeast and Siouthwest Areas Health & Welfare Fund,IL,No,754,2012-07-31,Paper,2014-01-23,Unknown,2012-07-31,Not Closed,2012,14,148,40,143
+431,430,Sleep HealthCenters LLC,MA,No,2988,2011-11-23,Laptop,2014-03-13,Unknown,2011-11-23,Not Closed,2011,19,724,16,143
+137,136,Walsh Pharmacy,MA,McKesson Pharmacy Systems LLC,11440,2010-06-03,"Other Portable Electronic Device, Other",2014-01-23,Unknown,2010-06-03,Not Closed,2010,19,938,36,129
+334,333,University of Kentucky - UK HealthCare,KY,No,3604,2011-06-07,Laptop,2014-04-23,Unknown,2011-06-07,Not Closed,2011,17,884,16,143
+500,499,Desert AIDS Project,CA,No,4400,2012-04-12,Desktop Computer,2014-01-23,Unknown,2012-04-12,Not Closed,2012,4,229,0,143
+200,199,Memorial Hospital of Gardena,CA,No,771,2010-10-14,Paper,2014-01-23,Unknown,2010-10-14,Not Closed,2010,4,508,40,143
+635,634,University of Michigan Health System,MI,"Omnicell, Inc.",3999,2012-11-14,Laptop,2014-01-23,Unknown,2012-11-14,Not Closed,2012,22,890,16,148
+448,447,"Triumph, LLC",NC,No,2000,2011-12-13,Laptop,2014-01-23,Unknown,2011-12-13,Not Closed,2011,27,847,16,143
+853,852,Good Samaritan Hospital,CA,No,3833,2013-07-08,Laptop,2014-01-23,Unknown,2013-07-08,Not Closed,2013,4,293,16,143
+573,572,"Cancer Care Group, P.C.",IN,No,55000,2012-07-19,Other Portable Electronic Device,2014-03-24,Unknown,2012-07-19,Not Closed,2012,15,126,35,143
+844,843,"Hope Community Resources, Inc.",AK,No,1556,2013-08-19,E-mail,2014-01-23,Unknown,2013-08-19,Not Closed,2013,0,350,11,143
+466,465,Robley Rex VA Medical Center ,KY,No,1182,2012-01-09,Paper,2014-01-23,Unknown,2012-01-09,Not Closed,2012,17,677,40,143
+889,888,UniHealth Source,GA,No,4500,2013-10-08,Laptop,2014-01-23,Unknown,2013-10-08,Not Closed,2013,10,860,16,143
+1050,1049,St. Francis Hospital,GA,No,1175,2014-05-30,E-mail,2014-06-18,Unknown,2014-05-30,Not Closed,2014,10,751,11,143
+175,174,"University of Oklahoma - Tulsa, Neurology Clinic",OK,No,19200,2010-07-28,Desktop Computer,2014-01-23,Unknown,2010-07-28,Not Closed,2010,36,898,0,143
+199,198,Newark Beth Israel Medical Center,NJ,"Professional Transcription Company, Inc.",1744,2010-01-01,Network Server,2014-06-19,"The covered entity's (CE) business associate (BA), Professional Transcription Company, posted the electronic protected health information (ePHI) of 1,744 individuals on a website portal of the BA.  The ePHI included names, dates of birth, diagnosis, and other clinical information.  Upon discovery of the breach, the BA shut down the applicable server.  The CE, Newark Beth Israel Medical Center, provided breach notification to HHS, the media, and affected individuals and also posted substitute notice on its website.  As a result of OCR's investigation, the BA located the ePHI online and contacted Google to block files that contained ePHI.  In addition, the BA retrained all employees regarding its security policies.  The CE terminated its BA agreement with the BA.  The breach incident involved a BA and occurred prior to the September 23, 2013, compliance date.  OCR verified that the CE had a proper BA agreement in place that restricted the BA's use and disclosure of PHI and required the BA to safeguard all PHI.",2010-01-01,Not Closed,2010,31,569,30,168
+60,59,VHS Genesis Lab Inc. ,IL,No,6800,2010-01-10,Paper,2014-01-23,Unknown,2010-01-10,Not Closed,2010,14,917,40,143
+307,306,Sutter Gould Medical Foundation (SGMF),CA,Fidelity National Technology Imaging (FNTI),1192,2011-05-23,Paper,2014-01-23,Unknown,2011-05-23,Not Closed,2011,4,789,40,84
+71,70,Medical Center At Bowling Green,KY,No,5148,2010-03-24,"Other Portable Electronic Device, Other",2014-01-23,Unknown,2010-03-24,Not Closed,2010,17,499,36,143
+930,929,"Min Yi, M.D.",CA,No,4676,2013-05-28,Other Portable Electronic Device,2014-02-21,Unknown,2013-05-28,Not Closed,2013,4,527,35,143
+804,803,Atlanta Center for Reproductive Medicine,GA,No,654,2013-07-12,E-mail,2014-01-23,Unknown,2013-07-12,Not Closed,2013,10,58,11,143
+722,721,John J. Pershing VA Medical Center,MO,No,589,2013-02-20,Paper,2014-06-20,"OCR opened an investigation of the covered entity (CE), John J. Pershing VA Medical Center, after the CE reported that its business associate (BA), Stress Laboratory, placed a box of unsecured protected health information (PHI) in an equipment storage room.  The PHI included the names, social security numbers, diagnoses, and age of approximately 589 individuals.  This breach incident involved a BA, and occurred prior to the September 23, 2013 compliance date.  The BA employee involved in this matter separated from employment in 2012, and the BA was reorganized and has been incorporated into the CE.  The CE provided breach notification to affected individuals, HHS, and the media.  Substitute notification was provided through a posting on the CE's main website with a toll-free information number.  The CE also offered one year of identity protection and credit monitoring services to affected individuals.  As a result of this incident, the CE adopted a new policy that provides guidance to its staff regarding the handling of PHI.  Additionally, the CE trained its employees on this new policy, and re-trained its employees on the Privacy, Security, and Breach Notification Rules.  Finally, OCR obtained assurances that the CE implemented the corrective action listed above.
+
+
+
+",2013-02-20,Not Closed,2013,24,403,40,143
+834,833,CaroMont Medical Group,NC,No,1310,2013-08-05,E-mail,2014-01-23,Unknown,2013-08-05,Not Closed,2013,27,134,11,143
+347,346,The Neurological Institute of Savannah & Center for Spine,GA,No,63425,2011-07-02,"Other Portable Electronic Device, Other",2014-01-23,Unknown,2011-07-02,Not Closed,2011,10,828,36,143
+590,589,"Alere Home Monitoring, Inc",CA,No,116506,2012-09-23,Laptop,2014-01-23,Unknown,2012-09-23,Not Closed,2012,4,32,16,143
+355,354,"Dr. Victoria Falcone, Falcone Cosmetic Services, PC, Falcone Cosmetic Services of NJ, PC",PA,"SpaMed Solutions, LLC, Edward McMenamin President,",3000,2011-08-14,"Laptop, Desktop Computer, Network Server, E-mail, Other Portable Electronic Device, Other, Electronic Medical Record, Paper",2014-06-10,Unknown,2011-08-14,Not Closed,2011,38,237,20,189
+907,906,Tranquility Counseling Services,NC,No,1683,2013-11-01,Paper,2014-01-23,Unknown,2013-11-01,Not Closed,2013,27,840,40,143
+476,475,Access Medical Group -IPA 344,PR,"T&P Consulting, INC DBA Quantum HC",7606,2012-01-11,"Laptop, Other Portable Electronic Device",2014-06-13,"An unencrypted laptop computer and external hard drive containing the electronic protected health information (ePHI) of 39,609 individuals were stolen from a staff member of the covered entity's (CE) business associate (BA).  The ePHI included names, ages, sex, social security numbers, medical services provided, diagnosis codes, and dates of service.  Upon discovery of the breach, the CE filed a police report and provided breach notification to HHS, the media and all affected individuals.  As a result of OCR's investigation, the CE had its BA conduct a risk analysis, implement new security policies and procedures to ensure adequate safeguards to protect ePHI, and retrain its employees.  In addition, the CE also had its BA change its security practices to include encryption on all laptops and restrict the use of portable media devices. OCR obtained assurance that the CE implemented the corrective action listed above and required one additional corrective action.  OCR identified the need for the CE to implement certain security policies, procedures and controls.",2012-01-11,Not Closed,2012,39,10,27,202
+789,788,Baylor All Saints Medical Center at Fort Worth,TX,No,940,,Other Portable Electronic Device,2014-02-12,Unknown,2013-05-07,2013-06-06,2013,44,72,35,143
+520,519,West Dermatology,CA,No,1900,,Other,2014-01-23,Unknown,2012-04-21,2012-04-22,2012,4,943,34,143
+942,941,"Lewis J. Sims, DPM, PC dba Sims and Associates Podiatry ",NY,No,6475,2014-01-10,Laptop,2014-04-21,Unknown,2014-01-10,Not Closed,2014,34,455,16,143
+430,429,Concentra Health,TX,No,870,2011-11-30,Laptop,2014-01-23,Unknown,2011-11-30,Not Closed,2011,44,194,16,143
+345,344,St. Francis Hospital,DE,No,948,2011-06-01,"Other Portable Electronic Device, Other",2014-06-10,Unknown,2011-06-01,Not Closed,2011,8,751,36,143
+352,351,Capron Rescue Squad District,IL,No,815,2011-02-05,Laptop,2014-01-23,Unknown,2011-02-05,Not Closed,2011,14,128,16,143
+333,332,Health Care Service Corporation,IL,No,501,2011-06-28,Paper,2014-01-23,Unknown,2011-06-28,Not Closed,2011,14,324,40,143
+108,107,Centerstone,TN,No,1537,2010-05-01,"Desktop Computer, Paper",2014-01-23,Unknown,2010-05-01,Not Closed,2010,43,144,10,143
+946,945,University of California Davis Medical Center,CA,No,2269,2013-12-13,E-mail,2014-04-21,Unknown,2013-12-13,Not Closed,2013,4,878,11,143
+532,531,"Volunteer State Health Plan, Inc. ",TN,No,1102,,Paper,2014-01-23,Unknown,2012-03-16,2012-04-20,2012,43,929,40,143
+754,753,UMASSAmherst,MA,No,1670,2012-10-22,Desktop Computer,2014-01-23,Unknown,2012-10-22,Not Closed,2012,19,853,0,143
+592,591," Philip P Corneliuson, DDS, INC.",CA,No,980,2012-09-15,Desktop Computer,2014-01-23,Unknown,2012-09-15,Not Closed,2012,4,1,0,143
+606,605,"Hawaii State Department of Health, Adult Mental Health Division",HI,No,674,2012-09-25,Desktop Computer,2014-01-23,Unknown,2012-09-25,Not Closed,2012,11,322,0,143
+313,312,"NOL, LLC d/b/a Premier Radiology",TN,No,810,2011-05-07,Laptop,2014-04-23,Unknown,2011-05-07,Not Closed,2011,43,554,16,143
+741,740,"Piedmont HealthCare, P.A.",NC,"E-dreamz, Inc.",1924,2013-03-28,Network Server,2014-01-23,Unknown,2013-03-28,Not Closed,2013,27,628,30,76
+615,614,Okaloosa County Public Safety,FL,"Advanced Data Processing, Inc.",715,,Desktop Computer,2014-01-23,Unknown,2012-06-15,2012-10-01,2012,9,590,0,10
+50,49,"Ernest T. Bice, Jr. DDS, P.A.",TX,No,21000,2010-02-20,"Other Portable Electronic Device, Other",2014-01-23,"Three unencrypted external back-up drives were stolen from a safe in the covered entity's locked office.  The laptop computer contained the protected health information of approximately 21,000 individuals.  The protected health information involved in the breach included names, addresses phone numbers, dates of birth, social security numbers, insurance information, and treatment histories.  Following the breach, the covered entity moved back-up data offsite and encrypted all workstations.  Additionally, OCR's investigation resulted in the covered entity improving their physical safeguards and in retraining employees.
+
+",2010-02-20,Not Closed,2010,44,252,36,143
+140,139,"Thomas Jefferson University Hospitals, Inc.",PA,No,21000,2010-06-14,Laptop,2014-01-23,Unknown,2010-06-14,Not Closed,2010,38,833,16,143
+983,982,"Orlando Health, Inc.",FL,No,586,2014-01-28,Other Portable Electronic Device,2014-04-21,Unknown,2014-01-28,Not Closed,2014,9,602,35,143
+783,782,The Brookdale Hospital and Medical Center,NY,No,2700,2013-05-24,Other Portable Electronic Device,2014-01-23,Unknown,2013-05-24,Not Closed,2013,34,811,35,143
+77,76,VA Eastern Colorado Health Care System,CO,No,649,2010-01-19,Paper,2014-06-19,"A covered entity's (CE's) employee placed paper records containing protected health information (PHI) in an unsecured box that was left undiscovered in a public parking garage for four days.  The box contained the PHI of 649 patients.  The PHI included treatment records, productivity reports, coding information, names, medical treatments, conditions, diagnoses, and social security numbers.  Upon discovery of the breach, the CE notified the affected individuals and provided credit protection to those whose social security numbers had been breached.  The CE provided OCR with copies of its breach prevention policies and procedures. Following OCR's investigation, the employee who left the records resigned from her position and the CE improved its breach response procedures. ",2010-01-19,Not Closed,2010,5,912,40,143
+11,10,The Children's Hospital of Philadelphia,PA,No,943,2009-10-20,Laptop,2014-01-23,Unknown,2009-10-20,Not Closed,2009,38,814,16,143
+657,656,"Lee D. Pollan, DMD, PC",NY,No,19178,,Laptop,2014-05-28,"OCR opened an investigation of the covered entity (CE) after it reported an unencrypted laptop was stolen that contained the electronic protected health information (ePHI) of 19,178 individuals.  The ePHI included names, addresses, zip codes, dates of birth, social security numbers, claims information, and diagnosis codes.  Upon discovery of the breach, the CE filed a police report to recover the stolen items.  As a result of OCR's investigation, the CE encrypted the backup drive of the contents of the laptop computer.  The CE also trained all staff on the use of encryption to safeguard data on personal computers and mobile devices.",2012-11-06,2012-11-15,2012,34,452,16,143
+719,718,"Texas Health Care, P.L.L.C.",TX,No,554,2013-03-10,Paper,2014-01-23,Unknown,2013-03-10,Not Closed,2013,44,804,40,143
+142,141,Idaho Power Group Health Plan,ID,Mercer Health & Benefits,5500,2010-03-29,Other,2014-01-23,"Idaho Power Group Health Plan's business associate, Mercer Health and Benefits, lost a backup tape as it was being sent via FEDEX from Boise to Seattle. The backup tape contained information of about 375,000 individuals that Mercer serviced. The total affected at Idaho Power was about 5,500 current and former employees and their dependents. The protected health information involved included names, addresses, dates of birth, and social security numbers. Although Mercer concluded that the lost tape was configured so that even a sophisticated user would be unlikely to be able to access the data within, both Mercer and Idaho Power notified all possible affected individuals and offered free credit protection services. To prevent a similar breach from occurring in the future, Mercer now stores backup tapes through a third party vendor who offers secure transport services. Mercer's Boise office now encrypts backup tapes. Following the incident, Idaho Power renegotiated its contract with Mercer and continues to evaluate its business relationship with Mercer.
+
+",2010-03-29,Not Closed,2010,13,367,34,134
+690,689,The Brookdale University Hospital and Medical Center,NY,Health Plus Amerigroup,28187,2012-09-21,Other Portable Electronic Device,2014-06-20,"The covered entity's (CE) business associate (BA), Health Plus Amerigroup, mailed an unencrypted compact disk that contained the electronic protected health information (ePHI) of 28,187 individuals to the CE, The Brookdale University Hospital and Medical Center.  OCR closed this breach report and consolidated into an existing breach report filed by OHP PHSP, Inc. regarding the same issues.",2012-09-21,Not Closed,2012,34,812,35,97
+300,299,Spartanburg Regional Healthcare System,SC,No,400000,2011-03-28,Desktop Computer,2014-01-23,Unknown,2011-03-28,Not Closed,2011,41,743,0,143
+765,764,Aflac,GA,Alberto Gerardo Vazquez Rivera,679,2013-05-09,Laptop,2014-01-23,Unknown,2013-05-09,Not Closed,2013,10,27,16,16
+216,215,Mankato Clinic,MN,No,3159,2010-11-01,Laptop,2014-01-23,Unknown,2010-11-01,Not Closed,2010,23,486,16,143
+809,808,"Hankyu Chung, M.D.",CA,No,2182,2013-06-17,Laptop,2014-01-23,Unknown,2013-06-17,Not Closed,2013,4,316,16,143
+114,113,Department of Health Care Policy & Financing,CO,Governor's Office of Information Technology,105470,2010-05-17,Desktop Computer,2014-01-23,Unknown,2010-05-17,Not Closed,2010,5,225,0,89
+424,423,University of Nebraska Medical Center,NE,No,611,2011-11-15,Paper,2014-04-23,Unknown,2011-11-15,Not Closed,2011,29,895,40,143
+679,678,Heyman HospiceCare at Floyd,GA,No,1819,2013-01-04,Laptop,2014-01-23,Unknown,2013-01-04,Not Closed,2013,10,343,16,143
+278,277,West Lake Hospital ,IL,No,686,2011-03-10,"Laptop, Desktop Computer, Network Server, E-mail",2014-03-24,Unknown,2011-03-10,Not Closed,2011,14,945,18,143
+362,361,University of Wisconsin Oshkosh,WI,Living Healthy Community Clinic,3000,2011-07-18,Desktop Computer,2014-01-23,Unknown,2011-07-18,Not Closed,2011,49,905,0,122
+276,275,"Keith & Fisher, DDS, PA",NC,No,6000,2011-02-16,Network Server,2014-01-23,Unknown,2011-02-16,Not Closed,2011,27,419,30,143
+919,918,Cook County Health & Hospitals System,IL,No,22511,2013-11-12,E-mail,2014-02-11,Unknown,2013-11-12,Not Closed,2013,14,197,11,143
+810,809,"ICS Collection Service, Inc. on behalf of University of Chicago Physicians Group",IL,"ICS Collection Service, Inc.",1290,2013-07-09,Other,2014-01-23,Unknown,2013-07-09,Not Closed,2013,14,364,34,107
+982,981,Yellowstone Boys and Girls Ranch,MT,No,543,2013-07-11,Paper,2014-06-24,Unknown,2013-07-11,Not Closed,2013,26,960,40,143
+553,552,"Adult & Child Center, Inc.",IN,"Choices, Inc.",550,2012-05-10,Other,2014-01-23,Unknown,2012-05-10,Not Closed,2012,15,12,34,50
+760,759,"Gulf Breeze Family Eyecare, Inc",FL,No,9626,,"Desktop Computer, Network Server, E-mail, Electronic Medical Record, Paper",2014-01-23,Unknown,2013-03-08,2013-05-09,2013,9,308,4,143
